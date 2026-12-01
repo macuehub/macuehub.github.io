@@ -39,14 +39,32 @@
         {
           "questionJa": "参加費はいくらになりますか。",
           "questionEn": "How much is the registration fee?",
-          "answerJa": "懇親会用に数千円程度を予定しております。申請中の助成金の結果によって変動しますので、最終的な参加費は1月下旬~2月上旬にアナウンスします。",
-          "answerEn": "The registration fee is expected to be a few thousand Japanese yen to cover the cost of the social gathering. However, the exact amount will depend on the outcome of our pending grant applications. The final registration fee will be announced between late January and early February."
+          "answerJa": "主に懇親会用に数千円程度を予定しております。申請中の助成金の結果によって変動しますので、最終的な参加費は1月中旬にアナウンスします。",
+          "answerEn": "The registration fee is expected to be a few thousand Japanese yen to cover mainly the cost of the social gathering. However, the exact amount will depend on the outcome of our pending grant applications. The final registration fee will be announced at middle January."
+        },
+        {
+          "questionJa": "参加費が最大でどれくらいになるかを知りたいです。",
+          "questionEn": "How much is the maximum of the registration fee?",
+          "answerJa": "現在、準備中です。12月中旬までにはアナウンスします",
+          "answerEn": "We are now calculate the maximum fee. The tentative fee will be announced at middle December."
         },
         {
           "questionJa": "参加費はいつ・どのように払えば良いですか。",
           "questionEn": "When and how should I pay the registration fee?",
           "answerJa": "最終的な参加費の決定後に案内します。支払い方法は現段階では未定です。",
           "answerEn": "We will provide further details once the final registration fee has been determined. The payment method has not yet been decided."
+        },
+        {
+          "questionJa": "朝食や昼食は支給されますか。",
+          "questionEn": "Will morning or lunch be provided?",
+          "answerJa": "朝食は各自で手配をお願いします。昼食は未定で、助成金採択状況によって変動します。2日目昼食は全員に支給し、1日目と3日目の昼食は希望者のみ実費で弁当を頼む形を検討しています。",
+          "answerEn": "Participants are responsible for arranging their own breakfast. Lunch arrangements have not yet been finalized and will depend on the outcome of our grant applications. Lunch will be provided to all participants on the second day. For the first and third days, we are considering offering optional boxed lunches (bento) for participants who wish to order them at their own expense."
+        },
+        {
+          "questionJa": "昼食がどうなるかはいつ分かりますか。",
+          "questionEn": "When will the lunch arrangements be finalized?",
+          "answerJa": "1月下旬になると思われます。運営での弁当手配(実費負担)を行う場合、それ以降に希望者を集約しますので、案内があり次第、期日までの回答をお願いします。",
+          "answerEn": "We expect the lunch arrangements to be finalized in late January. If the organizing committee arranges boxed lunches (bento) at participants' own expense, we will collect orders from interested participants after that. Please respond by the specified deadline once further information is announced."
         },
         {
           "questionJa": "旅費や宿泊費の支援はありますか。",
@@ -172,8 +190,8 @@
         {
           "questionJa": "口頭発表を申し込むことができますか。",
           "questionEn": "How many minutes will be allotted for each oral presentation?",
-          "answerJa": "現時点では未定です。いくつかの枠を設けたいと思っていますが、現在プログラムのスロット数を調整中のため、決まり次第ご案内します。",
-          "answerEn": "This has not yet been decided. We hope to offer a few slots for oral presentations, but we are currently adjusting the program schedule. We will provide an update once the details have been finalized."
+          "answerJa": "現時点では未定です。発表時間を長めに設定する都合上プログラムのスロット数が限られていまうため、難しい可能性があります。",
+          "answerEn": "This has not yet been decided. Because the time of each presentation is longer than the usual conferences, the number of slots are a few."
         },
         {
           "questionJa": "口頭発表は1人何分でしょうか。",
@@ -233,8 +251,8 @@
         {
           "questionJa": "宿泊は無料ですか。",
           "questionEn": "Is accommodation free of charge?",
-          "answerJa": "会期中の大学内の宿泊施設利用は無料で宿泊いただけます。前泊・後泊の宿泊費は個別判断となりますので、個別にお問い合わせください。1泊あたり学生1,000円、学生以外2,100円です。",
-          "answerEn": "Accommodation at the university's facilities is free of charge during the workshop. Financial support for additional overnight stays before or after the workshop will be considered on a case-by-case basis, so please contact us individually for details. The regular accommodation fees are JPY 1,000 per night for students and JPY 2,100 per night for non-students."
+          "answerJa": "会期中の大学内の宿泊施設利用は無料で宿泊いただけます。前泊・後泊の宿泊費は個別判断となりますので、個別にお問い合わせください。有料となる場合、1泊あたり学生1,000円、学生以外2,100円です。",
+          "answerEn": "Accommodation at the university's facilities is free of charge during the workshop. Financial support for additional overnight stays before or after the workshop will be considered on a case-by-case basis, so please contact us individually for details. The regular accommodation fees are JPY 1,000 per night for students and JPY 2,100 per night for non-students if we can not support financially."
         },
         {
           "questionJa": "宿泊は個室ですか。",
@@ -247,6 +265,12 @@
           "questionEn": "What amenities are provided at the university accommodation facilities?",
           "answerJa": "あり:冷蔵庫,電子レンジ,電気ポット,ドライヤー,ボディーソープ,リンスインシャンプー,ナイトガウン,ハンドタウル,バスタオル,バスマット,ハンガー \nなし:歯ブラシ,シェーバー",
           "answerEn": "Available amenities: Refrigerator, microwave, electric kettle, hair dryer, body soap, 2-in-1 shampoo and conditioner, nightgown, hand towel, bath towel, bath mat, and hangers. \nNot provided: Toothbrushes and razors."
+        },
+        {
+          "questionJa": "大学宿泊施設への宿泊ありの募集が終わったあとに申し込んだ場合は、宿泊費支援を受けることができますか？",
+          "questionEn": "Can we receive the financial support for staying after finishing the campus staying registration?",
+          "answerJa": "予算枠の範囲で支援します。そのため、旅費支援の実施状況によって支援可能な人数は変動します。おおよその支援可能な人数はホームページで案内する予定ですが、ホームページではリアルタイムに情報が更新できない場合があります。",
+          "answerEn": "We will support the fee for staying hotels as long as our budget. As the remaining budget changes dependent on the situation of travel support, the number of pepole we can support will change. We will announce the approximate number of people who we can support, but the update may not be realtime, and there will be a lag."
         },
         {
           "questionJa": "子連れで参加したいのですが、子どもや配偶者は宿泊可能ですか。",
@@ -289,8 +313,8 @@
         {
           "questionJa": "問い合わせたのですが返信が届きません。",
           "questionEn": "I have sent an inquiry but have not received a response.",
-          "answerJa": "2週間以上返答がない場合や、急ぎの場合は shimodaira_tsuyoshi[@ mark here]soken.ac.jp までお問い合わせください。なお、実行委員長の博士論文執筆のため、反応が遅くなる場合があります。特に11月中旬〜下旬・年末年始は反応が遅くなる可能性が高いです。",
-          "answerEn": "If you have not received a response within two weeks, or if your inquiry is urgent, please contact us at shimodaira_tsuyoshi[@ mark here]soken.ac.jp. Please note that responses may be delayed as the chair of the organizing committee is currently working on their doctoral dissertation. Delays are particularly likely in mid-to-late November and during the year-end and New Year holiday period."
+          "answerJa": "2週間以上返答がない場合や、急ぎの場合は shimodaira_tsuyoshi[@ mark here]soken.ac.jp までお問い合わせください。なお、実行委員長の博士論文執筆のため、反応が遅くなる場合があります。特に年末年始は反応が遅くなり、12月24日~1月3日の間の問い合わせには対応できない可能性が高いです。",
+          "answerEn": "If you have not received a response within two weeks, or if your inquiry is urgent, please contact us at shimodaira_tsuyoshi[@ mark here]soken.ac.jp. Please note that responses may be delayed as the chair of the organizing committee is currently working on their doctoral dissertation. Please note that response times may be slower during the year-end and New Year holiday season, and we will likely be unable to respond to inquiries received between December 24 and January 3."
         },
         {
           "questionJa": "FAQにない質問はどこに問い合わせればよいですか。",
