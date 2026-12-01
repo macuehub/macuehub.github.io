@@ -42,10 +42,10 @@ async function renderProgram() {
     if (programPdf && program.pdfUrl) {
     const pdfPath = `${DATA_ROOT}/${program.pdfUrl}`;
     programPdf.innerHTML = `<a class="button button-secondary" href="${esc(pdfPath)}" target="_blank" rel="noopener">
-            ${LANGUAGE === "ja" ? "PDF" : "View program PDF"}</a>`;
+        ${LANGUAGE === "ja" ? "PDF" : "View program PDF"}</a>`;
     }
 }
-async function renderSpeakers(){const c=document.querySelector("[data-speakers-list]");if(!c)return;const a=await getData("speakers");c.innerHTML=a.map(i=>`<article class="speaker"><div class="speaker-photo">${i.image?`<img src="${esc(i.image)}" alt="">`:"Photo"}</div><div><h3>${esc(text(i,"name"))}</h3><p class="affiliation">${esc(text(i,"affiliation"))}</p><p>${esc(text(i,"bio"))}</p><p>${esc(text(i,"keyword"))}</p>${i.profileUrl?`<a class="text-link" href="${esc(i.profileUrl)}">${LANGUAGE==="ja"?"研究者プロフィール":"Research profile"} →</a>`:""}</div></article>`).join("")}
+async function renderSpeakers(){const c=document.querySelector("[data-speakers-list]");if(!c)return;const a=await getData("speakers");c.innerHTML=a.map(i=>`<article class="speaker"><div class="speaker-photo">${i.image?`<img src="${esc(i.image)}" alt="">`:"Photo"}</div><div><h3>${esc(text(i,"name"))}</h3><p class="affiliation">${esc(text(i,"affiliation"))}</p><p>${esc(text(i,"bio"))}</p><p>${esc(text(i,"keyword"))}</p>${i.profileUrl?`<a class="text-link" href="${esc(i.profileUrl)}" target="_blank" rel="noopener">${LANGUAGE==="ja"?"研究者プロフィール":"Research profile"} →</a>`:""}</div></article>`).join("")}
 async function renderCommittee(){const c=document.querySelector("[data-committee-list]");if(!c)return;const a=await getData("committee");c.innerHTML=a.map(i=>`<article class="committee-member"><p class="committee-role">${esc(text(i,"role"))}</p><h3>${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(text(i,"name"))}</a>`:esc(text(i,"name"))}</h3><p>${esc(text(i,"affiliation"))}</p></article>`).join("")}
 async function renderLocation(){const c=document.querySelector("[data-location]");
     if(!c)return;const d=await getData("location");
@@ -71,7 +71,10 @@ async function renderRegistration(){
             <p>${esc(text(d,"intro"))}</p>
             <div class="info-table">
                 <div class="info-row">
-                    <div class="info-key">${LANGUAGE==="ja"?"参加登録締切":"Registration Deadline"}</div><div>${esc(text(d,"deadlineRegi"))}</div>
+                    <div class="info-key">${LANGUAGE==="ja"?"参加登録締切 (大学宿泊あり)":"Registration Deadline (Stay in campus accomodation)"}</div><div>${esc(text(d,"deadlineRegi"))}</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-key">${LANGUAGE==="ja"?"参加登録締切 (大学宿泊なし)":"Registration Deadline (No stay in campus accomodation)"}</div><div>${esc(text(d,"deadlineRegiNoStay"))}</div>
                 </div>
                 <div class="info-row">
                     <div class="info-key">${LANGUAGE==="ja"?"発表演題登録締切":"Submission Abstract Deadline"}</div><div>${esc(text(d,"deadlineAbst"))}</div>
@@ -87,7 +90,9 @@ async function renderRegistration(){
                 </div>
             </div>
             <p>
-            <a class="button" href="${esc(d.formUrlRegi)}" target="_blank" rel="noopener">${LANGUAGE==="ja"?"参加登録フォームを開く":"Open registration form"}</a>
+            <a class="button" href="${esc(d.formUrlRegi)}" target="_blank" rel="noopener">${LANGUAGE==="ja"?"参加登録フォーム(大学宿泊あり)を開く":"Open registration form (Stay in campus)"}</a>
+            <a class="button" href="${esc(d.formUrlRegiNoStay)}" target="_blank" rel="noopener">${LANGUAGE==="ja"?"参加登録フォーム(大学宿泊なし)を開く":"Open registration form (No stay in campus)"}</a>
+            <p>
             <a class="button" href="${esc(d.formUrlRegiAbst)}" target="_blank" rel="noopener">${LANGUAGE==="ja"?"発表演題登録フォームを開く":"Abstract Submission"}</a>
             <a class="button button-secondary" href="${esc(d.formUrlTravelGrant)}" target="_blank" rel="noopener">${LANGUAGE==="ja"?"旅費支援申請フォームを開く":"Travel Support Application"}</a></p>
         </div>
