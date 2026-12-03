@@ -189,13 +189,13 @@
         },
         {
           "questionJa": "口頭発表を申し込むことができますか。",
-          "questionEn": "How many minutes will be allotted for each oral presentation?",
-          "answerJa": "現時点では未定です。発表時間を長めに設定する都合上プログラムのスロット数が限られていまうため、難しい可能性があります。",
-          "answerEn": "This has not yet been decided. Because the time of each presentation is longer than the usual conferences, the number of slots are a few."
+          "questionEn": "Can I apply to give an oral presentation?",
+          "answerJa": "申込できません。発表時間を長めに設定しているため、プログラムのスロット数が限られています。休憩時間やフリーディスカッションの時間をご活用ください。",
+          "answerEn": "No. Because the time of each presentation is longer than the usual conferences, the number of slots are limited. Please make use of the breaks and free times for discussion."
         },
         {
           "questionJa": "口頭発表は1人何分でしょうか。",
-          "questionEn": "Can I apply to give an oral presentation?",
+          "questionEn": "How many minutes will be allotted for each oral presentation?",
           "answerJa": "1人あたり45分を想定しています。質疑応答の時間配分やタイミングは、発表者がそれぞれ決めるものとします。",
           "answerEn": "Each oral presentation is expected to be allotted 45 minutes. Presenters may decide how much time to allocate for Q&A and when to take questions during their presentations."
         },
