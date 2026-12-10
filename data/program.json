@@ -20,7 +20,7 @@
           "personEn": "Organizing Commitee"
         },
         {
-          "time": "13:00-13:10",
+          "time": "12:40-12:50",
           "typeJa": "開会",
           "typeEn": "Opening",
           "titleJa": "開会挨拶・趣旨説明",
@@ -29,7 +29,7 @@
           "personEn": "Organizer name (Affiliation)"
         },
         {
-          "time": "13:10-13:20",
+          "time": "12:50-12:55",
           "typeJa": "開会",
           "typeEn": "Opening",
           "titleJa": "RCEIS紹介",
@@ -38,7 +38,7 @@
           "personEn": "Tsuyoshi Shimodaira (The Graduate University for Advanced Studies, Research Center for Integrative Evolutionary Science)"
         },
         {
-          "time": "13:20-14:50",
+          "time": "13:00-14:40",
           "typeJa": "研究発表",
           "typeEn": "Research Presentations",
           "titleJa": "研究発表セッション I",
@@ -47,7 +47,7 @@
           "personEn": "Speaker name (Affiliation)"
         },
         {
-          "time": "15:20-16:50",
+          "time": "15:10-16:50",
           "typeJa": "研究発表",
           "typeEn": "Research Presentations",
           "titleJa": "研究発表セッション Ⅱ",
@@ -86,7 +86,7 @@
           "titleEn": "Networking Coffee Break"
         },
         {
-          "time": "9:00-10:30",
+          "time": "9:00-10:40",
           "typeJa": "研究発表",
           "typeEn": "Research Presentations",
           "titleJa": "研究発表セッション Ⅲ(日本語)",
@@ -95,7 +95,7 @@
           "personEn": "List presenters, presentation titles, and affiliations."
         },
         {
-          "time": "11:00-11:45",
+          "time": "11:10-11:55",
           "typeJa": "研究発表",
           "typeEn": "Research Presentations",
           "titleJa": "研究発表セッション Ⅳ(日本語)",
@@ -104,14 +104,14 @@
           "personEn": "List presenters, presentation titles, and affiliations."
         },
         {
-          "time": "13:00-13:50",
+          "time": "12:40-13:20",
           "typeJa": "ポスター",
           "typeEn": "Poster Session",
           "titleJa": "ポスターセッション",
           "titleEn": "Poster Session"
         },
         {
-          "time": "14:00-15:30",
+          "time": "13:30-15:10",
           "typeJa": "研究発表",
           "typeEn": "Research Presentations",
           "titleJa": "研究発表セッション Ⅴ",
@@ -120,7 +120,7 @@
           "personEn": "List presenters, presentation titles, and affiliations."
         },
         {
-          "time": "16:00-17:30",
+          "time": "15:40-17:20",
           "typeJa": "研究発表",
           "typeEn": "Research Presentations",
           "titleJa": "研究発表セッション Ⅵ",
@@ -129,7 +129,7 @@
           "personEn": "List presenters, presentation titles, and affiliations."
         },
         {
-          "time": "18:00-20:30",
+          "time": "18:30-20:30",
           "typeJa": "Networking",
           "typeEn": "Networking",
           "titleJa": "懇親会",
